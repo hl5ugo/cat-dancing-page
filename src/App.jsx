@@ -3,6 +3,8 @@ import './styles/global.css';
 import Layout from './components/Layout';
 import DancingCat from './components/DancingCat';
 import AnimationControls from './components/AnimationControls';
+import AdSlot from './components/AdSlot';
+import AffiliateProducts from './components/AffiliateProducts';
 import { useAnimation } from './hooks/useAnimation';
 
 export default function App() {
@@ -17,6 +19,8 @@ export default function App() {
         onToggle={toggle}
         onSpeedChange={changeSpeed}
       />
+      <AdSlot />
+      <AffiliateProducts />
     </Layout>
   );
 }

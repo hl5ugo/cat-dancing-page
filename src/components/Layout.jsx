@@ -3,6 +3,9 @@ export default function Layout({ children }) {
     <main className="layout">
       <h1 className="title">🎵 춤추는 고양이 🎵</h1>
       {children}
+      <footer className="site-footer">
+        <a href="/privacy.html">개인정보처리방침</a>
+      </footer>
     </main>
   );
 }
