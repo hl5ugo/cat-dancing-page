@@ -8,35 +8,13 @@ export const adsense = {
   adSlot: import.meta.env.VITE_ADSENSE_AD_SLOT || '',
 };
 
-// 쿠팡 파트너스에서 발급받은 딥링크로 href를 교체하세요.
-// (쿠팡 파트너스 > 링크 생성 > 상품 검색 후 생성된 URL을 그대로 붙여넣으면 됩니다.)
-export const affiliateProducts = [
-  {
-    id: 'cat-tower',
-    name: '캣타워',
-    blurb: '춤추는 우리 고양이를 위한 튼튼한 캣타워',
-    emoji: '🏠',
-    href: 'https://link.coupang.com/a/REPLACE_ME_1',
-  },
-  {
-    id: 'cat-toy',
-    name: '깃털 낚싯대 장난감',
-    blurb: '신나는 댄스 타임 후 놀아주기 좋은 장난감',
-    emoji: '🎣',
-    href: 'https://link.coupang.com/a/REPLACE_ME_2',
-  },
-  {
-    id: 'cat-treat',
-    name: '고양이 간식',
-    blurb: '춤춘 보상으로 딱 좋은 츄르 & 간식',
-    emoji: '🍖',
-    href: 'https://link.coupang.com/a/REPLACE_ME_3',
-  },
-  {
-    id: 'cat-bed',
-    name: '포근한 방석 침대',
-    blurb: '신나게 춘 다음엔 폭신한 휴식을',
-    emoji: '🛏️',
-    href: 'https://link.coupang.com/a/REPLACE_ME_4',
-  },
-];
+// 화이트리 잠실새내점 홍보 카드 설정 — 매장 정보가 바뀌면 여기만 수정하세요.
+export const bakeryPromo = {
+  name: '화이트리 잠실새내점',
+  tagline: '갓 구운 식빵과 수제 잼',
+  reservationUrl: 'https://naver.me/5nhEIB6c',
+  items: [
+    { id: 'bread', name: '식빵', blurb: '매일 아침 갓 구운 폭신한 식빵', emoji: '🍞' },
+    { id: 'jam', name: '수제 잼', blurb: '식빵과 찰떡궁합인 수제 잼', emoji: '🍓' },
+  ],
+};

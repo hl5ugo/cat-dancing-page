@@ -4,7 +4,7 @@ import Layout from './components/Layout';
 import DancingCat from './components/DancingCat';
 import AnimationControls from './components/AnimationControls';
 import AdSlot from './components/AdSlot';
-import AffiliateProducts from './components/AffiliateProducts';
+import BakeryPromo from './components/BakeryPromo';
 import { useAnimation } from './hooks/useAnimation';
 
 export default function App() {
@@ -20,7 +20,7 @@ export default function App() {
         onSpeedChange={changeSpeed}
       />
       <AdSlot />
-      <AffiliateProducts />
+      <BakeryPromo />
     </Layout>
   );
 }

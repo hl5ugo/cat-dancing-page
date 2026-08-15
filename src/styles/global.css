@@ -203,22 +203,28 @@ body {
   border-radius: 12px;
 }
 
-/* ── Affiliate Products ── */
-.affiliate-section {
+/* ── Bakery Promo ── */
+.bakery-section {
   width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1rem;
+  gap: 0.8rem;
 }
 
-.affiliate-title {
+.bakery-title {
   font-size: 1.15rem;
   font-weight: 700;
   color: #D2691E;
 }
 
-.affiliate-grid {
+.bakery-tagline {
+  font-size: 0.85rem;
+  color: #a97c50;
+  text-align: center;
+}
+
+.bakery-grid {
   list-style: none;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -226,38 +232,35 @@ body {
   width: 100%;
 }
 
-.affiliate-card {
-  background: rgba(255,255,255,0.7);
-  border-radius: 14px;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-  transition: transform 0.15s, box-shadow 0.15s;
-}
-
-.affiliate-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
-}
-
-.affiliate-link {
+.bakery-card {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 0.3rem;
+  background: rgba(255,255,255,0.7);
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
   padding: 1rem 0.6rem;
+  text-align: center;
+}
+
+.bakery-emoji { font-size: 1.8rem; }
+.bakery-name { font-weight: 700; font-size: 0.9rem; color: #8B5E3C; }
+.bakery-blurb { font-size: 0.75rem; color: #a97c50; }
+
+.bakery-cta {
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 0.7rem 2rem;
+  border-radius: 999px;
   text-decoration: none;
-  color: #8B5E3C;
-  text-align: center;
+  background: linear-gradient(135deg, #FF8C94, #FFB347);
+  color: white;
+  box-shadow: 0 4px 16px rgba(255,100,100,0.35);
+  transition: transform 0.15s;
 }
 
-.affiliate-emoji { font-size: 1.8rem; }
-.affiliate-name { font-weight: 700; font-size: 0.9rem; }
-.affiliate-blurb { font-size: 0.75rem; color: #a97c50; }
-
-.affiliate-disclosure {
-  font-size: 0.7rem;
-  color: #b08968;
-  text-align: center;
-}
+.bakery-cta:hover { transform: scale(1.05); }
 
 /* ── Footer ── */
 .site-footer {
