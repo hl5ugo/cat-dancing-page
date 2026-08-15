@@ -183,3 +183,90 @@ body {
   .layout { gap: 2.5rem; padding: 3rem 2rem; }
   .cat-stage { height: 320px; }
 }
+
+/* ── Ad Slot ── */
+.ad-slot {
+  width: 100%;
+  min-height: 100px;
+}
+
+.ad-slot--placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.75rem;
+  color: #b08968;
+  background: rgba(255,255,255,0.5);
+  border: 1px dashed #e0c4a8;
+  border-radius: 12px;
+}
+
+/* ── Bakery Promo ── */
+.bakery-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.bakery-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #D2691E;
+}
+
+.bakery-tagline {
+  font-size: 0.85rem;
+  color: #a97c50;
+  text-align: center;
+}
+
+.bakery-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.8rem;
+  width: 100%;
+}
+
+.bakery-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  background: rgba(255,255,255,0.7);
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  padding: 1rem 0.6rem;
+  text-align: center;
+}
+
+.bakery-emoji { font-size: 1.8rem; }
+.bakery-name { font-weight: 700; font-size: 0.9rem; color: #8B5E3C; }
+.bakery-blurb { font-size: 0.75rem; color: #a97c50; }
+
+.bakery-cta {
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 0.7rem 2rem;
+  border-radius: 999px;
+  text-decoration: none;
+  background: linear-gradient(135deg, #FF8C94, #FFB347);
+  color: white;
+  box-shadow: 0 4px 16px rgba(255,100,100,0.35);
+  transition: transform 0.15s;
+}
+
+.bakery-cta:hover { transform: scale(1.05); }
+
+/* ── Footer ── */
+.site-footer {
+  font-size: 0.75rem;
+}
+
+.site-footer a {
+  color: #a97c50;
+}
